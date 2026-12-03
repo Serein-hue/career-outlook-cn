@@ -1,0 +1,14 @@
+# Private user context and local credentials
+**/personal-context.md
+**/private-context.md
+.env
+.env.*
+*.pem
+*.key
+
+# Local scratch files
+work/
+tmp/
+__pycache__/
+.DS_Store
+Thumbs.db
